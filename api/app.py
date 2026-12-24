@@ -33,12 +33,13 @@ app = FastAPI(
     version="1.0.0",
 )
 
-# Allow the local Next.js frontend to communicate with FastAPI.
+# Allow local development and the deployed Vercel frontend.
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
         "http://localhost:3003",
         "http://127.0.0.1:3003",
+        "https://facata-fraud-intelligence.vercel.app",
     ],
     allow_credentials=True,
     allow_methods=["*"],
