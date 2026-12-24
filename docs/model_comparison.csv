@@ -1,0 +1,5 @@
+Method,Precision,Recall (rows),Cases caught,False positives
+Rules,0.98,0.83,55/55,2
+Isolation Forest,0.95,0.32,27/55,2
+Random Forest,1.0,1.0,55/55,0
+Hybrid (rules + RF),0.98,1.0,55/55,2

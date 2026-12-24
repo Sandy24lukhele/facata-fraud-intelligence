@@ -1,0 +1,30 @@
+{
+  "cold_start_mode": "population",
+  "population_min": 200,
+  "spike_multiple": 5.0,
+  "merchant_allowlist": [
+    "SHOP001",
+    "SHOP002",
+    "SHOP003",
+    "SHOP004",
+    "SHOP005",
+    "SHOP006",
+    "SHOP007",
+    "SHOP008",
+    "SHOP009",
+    "SHOP010",
+    "SHOP011",
+    "SHOP012",
+    "SHOP013",
+    "SHOP014",
+    "SHOP015",
+    "SHOP016",
+    "SHOP017",
+    "SHOP018",
+    "SHOP019",
+    "SHOP020"
+  ],
+  "points": {
+    "new_receiver_large": 3
+  }
+}

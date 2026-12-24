@@ -1,0 +1,10 @@
+{
+  "min_history": 5,
+  "velocity_window_min": 10,
+  "velocity_max": 2,
+  "spike_multiple": 3.0,
+  "fan_in_window_days": 7,
+  "fan_in_threshold": 12,
+  "alert_threshold": 3,
+  "merchant_allowlist": ["SHOP001", "SHOP002"]
+}

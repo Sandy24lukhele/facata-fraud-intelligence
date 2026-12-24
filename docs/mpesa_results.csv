@@ -1,0 +1,4 @@
+Feature set,Precision,Recall,Avg precision
+All features,1.0,0.66,0.69
+No balance columns,0.05,0.02,0.04
+Balance columns only,1.0,0.66,0.68

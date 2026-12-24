@@ -1,0 +1,8 @@
+pandas
+numpy
+faker
+matplotlib
+scikit-learn
+fastapi
+uvicorn
+streamlit

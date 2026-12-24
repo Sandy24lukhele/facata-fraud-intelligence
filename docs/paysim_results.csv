@@ -1,0 +1,7 @@
+Feature set,Avg precision,Precision at k
+A. All features,1.0,1.0
+B. Balance columns only,1.0,1.0
+"C. No balance, with fan-in",0.467,0.468
+"D. No balance, no fan-in",0.433,0.46
+E. Amount and type only,0.312,0.299
+"F. Amount, type, fan-in",0.316,0.31

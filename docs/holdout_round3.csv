@@ -1,0 +1,4 @@
+Model,Old fraud recall,Drip rows caught,Drip cases caught,False positives
+"1. Base features, no drip in training",1.0,0/354,0/30,0
+"2. New features, no drip in training",1.0,0/354,0/30,1
+"3. New features, drip in training",1.0,187/354,30/30,138

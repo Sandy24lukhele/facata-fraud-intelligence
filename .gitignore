@@ -1,0 +1,34 @@
+venv/
+__pycache__/
+dir data\real
+# Frontend dependencies and build output
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local databases and logs
+*.db
+*.sqlite3
+*.log
+
+# Real/private datasets
+data/real/
+
+# Backup files
+api/app_backup.py
+
+docs/facata_replay_scored.csv
